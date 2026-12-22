@@ -19,8 +19,8 @@ build:
         {{/each}}
     {{/if}}
     - type: pre-built
-      url: https://github.com/dfinity/certified-assets/releases/download/v1.0.0/canister-release.wasm.gz
-      sha256: 1b518cfbaec12ff9873151472b8a009182cdd14e4b3517b9fd5048b598fd5ab1
+      url: https://github.com/dfinity/certified-assets/releases/download/v1.1.0/canister-release.wasm.gz
+      sha256: 922fd3ac8b98584912af8f50898aad8cad395674edbf6d2ac6ea3ebab703eed6
     {{#if metadata}}
     - type: script
       commands:
@@ -39,7 +39,7 @@ sync:
         {{/each}}
     {{/if}}
     - type: plugin
-      url: https://github.com/dfinity/certified-assets/releases/download/v1.0.0/plugin-release.wasm
-      sha256: 6deedcc2127a3bda014af9e08aff83ee58c95125050acb296676aa234906a08e
+      url: https://github.com/dfinity/certified-assets/releases/download/v1.1.0/plugin-release.wasm
+      sha256: 8535a16887c7bf40109e416325e87f472d5fc3ee8469ccf4180022b79eea8512
       dirs:
         - {{ dir }}
